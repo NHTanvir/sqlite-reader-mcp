@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-reader-mcp"
+version = "0.1.0"
+description = "SQLite MCP server: lets Claude and other AI assistants explore and query a SQLite database without being able to change it. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "sqlite", "database", "sql", "read-only"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/sqlite-reader-mcp"
+
+[project.scripts]
+sqlite-reader-mcp = "sqlite_reader_mcp.server:main"
+
+[tool.setuptools]
+packages = ["sqlite_reader_mcp", "sqlite_reader_mcp.tools"]
